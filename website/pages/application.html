@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete the Pixel Monster Media project request demonstration form.">
+    <meta name="author" content="Pixel Monster Media">
+    <title>Project Application | Pixel Monster Media</title>
+</head>
+
+<body>
+
+    <header id="top">
+        <h1>Project Request Form</h1>
+
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About Us</a></li>
+                <li><a href="../services.html">Our Services</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact Us</a></li>
+                <li><a href="application.html" aria-current="page">Request a Project</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Tell Us About Your Project</h2>
+
+            <p>
+                Complete the form below to demonstrate how
+                customers can request creative services.
+            </p>
+
+            <p>
+                <strong>
+                    This is an educational demonstration form.
+                    Use fictional information only.
+                    Applications are not processed.
+                </strong>
+            </p>
+
+            <!-- POST sends data in the request body.
+                 The action is a demonstration endpoint.
+                 No backend is implemented. -->
+
+            <form action="/submit-project" method="post">
+
+                <fieldset>
+                    <legend>Customer Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name (required):</label>
+                        <br>
+                        <input type="text" id="fullname" name="fullname" minlength="3" maxlength="100" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address (required):</label>
+                        <br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Telephone Number (required):</label>
+                        <br>
+                        <input type="tel" id="phone" name="phone" minlength="7" maxlength="20" required>
+                    </p>
+
+                    <p>
+                        <label for="business">Business Name (optional):</label>
+                        <br>
+                        <input type="text" id="business" name="business" maxlength="100">
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Project Information</legend>
+
+                    <p>
+                        <label for="service">
+                            Required Service:
+                        </label>
+
+                        <br>
+
+                        <select id="service" name="service" required>
+
+                            <option value="">Select a service</option>
+                            <option value="graphic-design">Graphic Design</option>
+                            <option value="branding">Business Branding</option>
+                            <option value="printing">Printing</option>
+                            <option value="photography">Photography</option>
+                            <option value="framing">Picture Framing</option>
+                            <option value="consultancy">Printing Consultancy</option>
+
+                        </select>
+                    </p>
+
+                    <fieldset>
+                        <legend>Project Urgency (required)</legend>
+
+                        <input type="radio" id="standard" name="urgency" value="standard" required>
+                        <label for="standard">Standard</label>
+
+                        <br>
+
+                        <input type="radio" id="urgent" name="urgency" value="urgent">
+                        <label for="urgent">Urgent</label>
+
+                        <br>
+
+                        <input type="radio" id="flexible" name="urgency" value="flexible">
+                        <label for="flexible">Flexible</label>
+
+                    </fieldset>
+
+                    <p>
+                        <label for="delivery">
+                            Preferred Delivery Date (optional):
+                        </label>
+
+                        <br>
+
+                        <input type="date" id="delivery" name="delivery">
+                    </p>
+
+                    <fieldset>
+                        <legend>Additional Requirements (optional)</legend>
+
+                        <input type="checkbox" id="design" name="extras" value="design">
+                        <label for="design">Design Assistance</label>
+
+                        <br>
+
+                        <input type="checkbox" id="printing" name="extras" value="printing">
+                        <label for="printing">Printing Assistance</label>
+
+                        <br>
+
+                        <input type="checkbox" id="consultation" name="extras" value="consultation">
+                        <label for="consultation">Creative Consultation</label>
+
+                    </fieldset>
+
+                    <p>
+                        <label for="description">
+                            Project Description
+                            (required, 20 to 1500 characters):
+                        </label>
+
+                        <br>
+
+                        <textarea id="description" name="description" rows="6" cols="40" minlength="20" maxlength="1500"
+                            required></textarea>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Confirmation</legend>
+
+                    <p>
+                        <input type="checkbox" id="agreement" name="agreement" value="accepted" required>
+
+                        <label for="agreement">
+                            I understand that this is a demonstration
+                            form and not a confirmed project booking
+                            (required).
+                        </label>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Project Request</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Need Assistance?</h2>
+
+            <p>
+                <a href="../contact.html">
+                    Contact Pixel Monster Media
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pixel Monster Media. All rights reserved.</p>
+
+        <p><a href="../index.html">Return to homepage</a></p>
+
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+
+</html>
