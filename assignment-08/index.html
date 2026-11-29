@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Application form for the Tech Prophet Mentorship Programme.">
+    <meta name="author" content="Edozie Chidili">
+    <title>Tech Prophet Mentorship Application</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Tech Prophet Mentorship Application Form</h1>
+
+        <p>
+            Welcome to the mentorship programme.
+            Complete the application form below.
+        </p>
+
+        <p>
+            Fields marked as required must be completed.
+            This is a demonstration form.
+            Please use fictional information.
+        </p>
+    </header>
+
+    <main>
+
+        <!-- POST is used to send application data in the request body.
+             The action is a demonstration endpoint without a backend. -->
+
+        <form action="/submit-application" method="post">
+
+            <!-- Personal Information -->
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="fullname">Full Name (required):</label>
+                    <br>
+                    <input type="text" id="fullname" name="fullname" minlength="3" maxlength="100" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address (required):</label>
+                    <br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number (required):</label>
+                    <br>
+                    <input type="tel" id="phone" name="phone" minlength="7" maxlength="20" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth (required):</label>
+                    <br>
+                    <input type="date" id="dob" name="dob" max="2026-11-29" required>
+                </p>
+
+                <fieldset>
+                    <legend>Gender (optional)</legend>
+
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <br>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <br>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+
+                    <br>
+
+                    <input type="radio" id="undisclosed" name="gender" value="prefer-not-to-say">
+                    <label for="undisclosed">
+                        Prefer not to say
+                    </label>
+
+                </fieldset>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Development Information -->
+
+            <fieldset>
+                <legend>Development Information</legend>
+
+                <p>
+                    <label for="experience">
+                        Current Experience Level (required):
+                    </label>
+
+                    <br>
+
+                    <select id="experience" name="experience" required>
+
+                        <option value="">Select your experience level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Areas of Interest</legend>
+
+                    <input type="checkbox" id="frontend" name="interests" value="frontend">
+                    <label for="frontend">Frontend Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="backend" name="interests" value="backend">
+                    <label for="backend">Backend Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="mobile" name="interests" value="mobile">
+                    <label for="mobile">Mobile App Development</label>
+
+                    <br>
+
+                    <input type="checkbox" id="ai" name="interests" value="ai">
+                    <label for="ai">Artificial Intelligence</label>
+
+                    <br>
+
+                    <input type="checkbox" id="design" name="interests" value="ui-ux">
+                    <label for="design">UI/UX Design</label>
+
+                </fieldset>
+
+                <p>
+                    <label for="track">
+                        Preferred Learning Track (required):
+                    </label>
+
+                    <br>
+
+                    <select id="track" name="track" required>
+
+                        <option value="">Select a learning track</option>
+                        <option value="frontend">Frontend Development</option>
+                        <option value="backend">Backend Development</option>
+                        <option value="fullstack">Full-Stack Development</option>
+                        <option value="mobile">Mobile App Development</option>
+                        <option value="ai">Artificial Intelligence</option>
+
+                    </select>
+                </p>
+
+                <p>
+                    <label for="github">
+                        GitHub Profile URL (optional):
+                    </label>
+
+                    <br>
+
+                    <input type="url" id="github" name="github" placeholder="https://github.com/username">
+                </p>
+
+                <p>
+                    <label for="motivation">
+                        Why do you want to join the mentorship?
+                        (required, 20 to 1000 characters)
+                    </label>
+
+                    <br>
+
+                    <textarea id="motivation" name="motivation" rows="6" cols="40" minlength="20" maxlength="1000"
+                        required></textarea>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Availability and Agreement -->
+
+            <fieldset>
+                <legend>Availability and Agreement</legend>
+
+                <fieldset>
+                    <legend>Preferred Availability (required)</legend>
+
+                    <input type="radio" id="weekdays" name="availability" value="weekdays" required>
+                    <label for="weekdays">Weekdays</label>
+
+                    <br>
+
+                    <input type="radio" id="weekends" name="availability" value="weekends">
+                    <label for="weekends">Weekends</label>
+
+                    <br>
+
+                    <input type="radio" id="flexible" name="availability" value="flexible">
+                    <label for="flexible">Flexible Schedule</label>
+
+                </fieldset>
+
+                <p>
+                    <strong>Mentorship Rules</strong>
+                </p>
+
+                <ul>
+                    <li>Attend scheduled mentorship sessions.</li>
+                    <li>Complete all assigned tasks.</li>
+                    <li>Respect mentors and fellow participants.</li>
+                    <li>Maintain honesty and academic integrity.</li>
+                </ul>
+
+                <p>
+                    <input type="checkbox" id="agreement" name="agreement" value="accepted" required>
+
+                    <label for="agreement">
+                        I have read and agree to the mentorship rules
+                        (required).
+                    </label>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Prophet Mentorship Programme.</p>
+    </footer>
+
+</body>
+
+</html>
