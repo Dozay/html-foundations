@@ -1,0 +1,78 @@
+<!-- 1. Original and repaired markup
+Example 1 — Login button
+Original markup: -->
+<div onclick="login()">Login</div>
+
+<!-- Repaired markup: -->
+<button type="submit">Login</button>
+<!-- Problem: A div is a generic container. It is not designed to function as a button and does not provide native keyboard interaction.
+Why the replacement is better:
+- Keyboard users can reach the button using Tab and activate it using Enter or Space.
+- Screen readers recognise and announce it as a button.
+- Other users can easily recognise it as an interactive control.
+- No JavaScript is needed to imitate native button behaviour.
+The submit button should be placed inside a form. If Login is intended to navigate to another page instead of submitting a form, an anchor element with an href should be used. -->
+
+<!-- 2. About Us heading
+Original markup: -->
+<div class="heading">About Us</div>
+
+<!-- Repaired markup: -->
+<h2>About Us</h2>
+
+<!-- Problem: A div does not communicate that the text is a heading, even if a CSS class makes it look like one.
+Why the replacement is better:
+- Screen-reader users can navigate between headings.
+- Users can understand the organisation of the webpage.
+- Search engines can better understand the content structure.
+- The h2 creates a logical hierarchy beneath the main h1 heading. -->
+
+<!-- 3. Image without alternative text
+Original markup: -->
+<img src="team.jpg">
+
+<!-- Repaired markup: -->
+<img src="team.jpg" alt="Members of the mentorship team">
+
+<!-- Problem: The image has no alternative text. Screen-reader users may not understand what the image represents.
+Why the replacement is better:
+- Screen readers can communicate the meaning of the photograph.
+- Users receive alternative information if the image fails to load.
+- The image becomes more accessible to visually impaired users.
+The example assumes that the photograph shows members of the mentorship team. The alternative text should be adjusted to match the actual photograph.
+For a genuinely decorative image, use: -->
+<img src="decoration.svg" alt="">
+
+<!-- This allows screen readers to ignore the decorative image.
+
+4. Input without an accessible label
+Original markup: -->
+<div>
+    Name
+    <input type="text">
+</div>
+
+<!-- Repaired markup: -->
+<label for="fullname">Name:</label>
+
+<input type="text" id="fullname" name="fullname">
+
+<!-- Problem: The word "Name" is not programmatically connected to the input field.
+Why the replacement is better:
+- Screen readers announce the purpose of the input.
+- Users can click the label to focus the input field.
+- Keyboard users can navigate to the input using Tab.
+- The matching for and id attributes establish a meaningful connection. -->
+
+<!-- 5. Meaningless link text
+Original markup: -->
+<a href="/services">Click here</a>
+
+<!-- Repaired markup: -->
+<a href="/services">Explore our mentorship services</a>
+
+<!-- Problem: The words "Click here" do not explain where the link leads.
+Why the replacement is better:
+- Screen-reader users can understand the destination without reading surrounding paragraphs.
+- Keyboard users can focus and activate the link using Enter.
+- All users can understand what to expect before following the link. -->

@@ -1,0 +1,109 @@
+Exercise 1 — Semantic HTML
+The aim is to replace non-semantic markup with meaningful headings, paragraphs, lists and buttons.
+
+Worked solution:
+<h2>Need help?</h2>
+
+<p>Our support team can assist you with:</p>
+
+<ul>
+    <li>Product advice</li>
+    <li>Technical support</li>
+    <li>Refunds and cancellations</li>
+</ul>
+
+<h3>Contact us now</h3>
+
+<p>Speak with our support team.</p>
+
+<button type="button">Find Contact Details</button>
+
+<h3>Find out answers</h3>
+
+<p>Discover answers to common questions.</p>
+
+<button type="button">Access Forums</button>
+
+
+These buttons demonstrate native controls. If their intended function is simply to open another webpage, links would be
+more appropriate.
+Exercise 2 — Accessible forms
+The aim is to associate inputs with their labels and group related personal information.
+<form>
+
+    <fieldset>
+
+        <legend>Personal Data</legend>
+
+        <p>
+            <label for="name">Name:</label>
+
+            <input type="text" id="name" name="name">
+        </p>
+
+        <p>
+            <label for="age">Age:</label>
+
+            <input type="number" id="age" name="age" min="0">
+        </p>
+
+        <p>
+            <label for="email">Email Address:</label>
+
+            <input type="email" id="email" name="email">
+        </p>
+
+    </fieldset>
+
+</form>
+
+
+Exercise 3 — Accessible links
+The aim is to use descriptive link text and inform users about downloadable file formats and large file sizes.
+<p>
+    Learn more about our activities:
+</p>
+
+<ul>
+    <li>
+        <a href="/fundraising">Fundraising information</a>
+    </li>
+
+    <li>
+        <a href="/education">Education programmes</a>
+    </li>
+
+    <li>
+        <a href="/resources/sponsorship.pdf">
+            Sponsorship information (PDF, 8 MB)
+        </a>
+    </li>
+
+    <li>
+        <a href="/resources/assessments.docx">
+            Assessment sheets (Word document)
+        </a>
+    </li>
+</ul>
+
+
+The destination paths are those used in the MDN exercise, not files hosted in your own project.
+Exercise 4 — Accessible images
+The aim is to distinguish meaningful images from decorative images.
+<header>
+
+    <img src="https://mdn.github.io/shared-assets/images/examples/star-pink_32x32.png" alt="">
+
+    <h1>Image Gallery</h1>
+
+</header>
+
+<main>
+
+    <img src="https://mdn.github.io/shared-assets/images/examples/ballon-portrait.jpg"
+        alt="Hot air balloon with a blue and white checked pattern">
+
+    <img src="https://mdn.github.io/shared-assets/images/examples/grapefruit-slice.jpg"
+        alt="Cross-section of a pink grapefruit">
+
+</main>

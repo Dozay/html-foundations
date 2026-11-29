@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A demonstration of accessible and semantic HTML.">
+    <meta name="author" content="Edozie Chidili">
+    <title>Accessible Mentorship Website</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Tech Prophet Mentorship</h1>
+
+        <p>Learning technology through accessible education.</p>
+
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Our Services</a></li>
+                <li><a href="#login">Login Section</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Accessible heading and meaningful image -->
+
+        <section id="about">
+
+            <h2>About Us</h2>
+
+            <p>
+                Our mentorship programme helps aspiring
+                developers acquire practical technology skills.
+            </p>
+
+            <figure>
+                <img src="images/team.jpg" alt="Members of the mentorship team">
+
+                <figcaption>
+                    Our mentorship team.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <!-- Meaningful link text -->
+
+        <section>
+            <h2>Discover Our Programme</h2>
+
+            <p>
+                Learn more about the training and support
+                available to participants.
+            </p>
+
+            <a href="#services">
+                Explore our mentorship services
+            </a>
+        </section>
+
+        <section id="services">
+
+            <h2>Our Services</h2>
+
+            <ul>
+                <li>Web development training</li>
+                <li>Practical coding exercises</li>
+                <li>Career guidance</li>
+                <li>Project-based learning</li>
+            </ul>
+
+        </section>
+
+        <!-- Accessible form and native button -->
+
+        <section id="login">
+
+            <h2>Member Login</h2>
+
+            <p>
+                This is a demonstration form.
+                Use fictional information only.
+            </p>
+
+            <!-- Demonstration endpoint without a backend -->
+
+            <form action="/login" method="post">
+
+                <fieldset>
+
+                    <legend>Login Details</legend>
+
+                    <p>
+                        <label for="fullname">Name:</label>
+                        <br>
+
+                        <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <br>
+
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </p>
+
+                    <button type="submit">Login</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Tech Prophet Mentorship.
+        </p>
+
+        <p>
+            This website demonstrates accessible HTML.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
