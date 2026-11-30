@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My personal portfolio and final HTML practical assessment.">
+    <meta name="author" content="Edozie Chidili">
+    <title>My Personal Portfolio</title>
+</head>
+
+<body>
+
+    <header id="home">
+
+        <h1>My Personal Portfolio</h1>
+
+        <p>Welcome to my web development journey.</p>
+
+        <nav aria-label="Primary navigation">
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- About section -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <figure>
+
+                <img src="images/me.jpg" alt="Portrait of Edozie Chidili" width="250">
+
+                <figcaption>
+                    Edozie Chidili, aspiring web developer.
+                </figcaption>
+
+            </figure>
+
+            <p>
+                I am a creative professional with an interest
+                in graphic design, photography and web development.
+            </p>
+
+            <p>
+                I am currently learning HTML through
+                a web development mentorship programme.
+            </p>
+
+        </section>
+
+        <!-- Frontend development section -->
+
+        <section id="projects">
+
+            <h2>My Projects and Learning Journey</h2>
+
+            <article>
+
+                <h3>Frontend Development</h3>
+
+                <p>
+                    Frontend development involves building
+                    the part of an application users interact with.
+                </p>
+
+                <h4>Things frontend developers learn:</h4>
+
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+            </article>
+
+            <article>
+
+                <h3>My HTML Projects</h3>
+
+                <p>
+                    These projects demonstrate my understanding
+                    of HTML fundamentals.
+                </p>
+
+                <ol>
+                    <li>
+                        <a href="challenge-01.html">
+                            HTML Document Structure
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="challenge-02.html">
+                            Semantic Navigation
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="challenge-03.html">
+                            Content Structure
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="challenge-04.html">
+                            Accessible Contact Form
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="challenge-05.html">
+                            Repaired HTML Markup
+                        </a>
+                    </li>
+                </ol>
+
+            </article>
+
+        </section>
+
+        <!-- Contact section -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>
+                Complete the contact form below.
+            </p>
+
+            <p>
+                <strong>
+                    This is a demonstration form.
+                    Use fictional information only.
+                </strong>
+            </p>
+
+            <!-- POST submits data in the request body.
+                 No working backend is implemented. -->
+
+            <form action="/submit-contact" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="name">Name:</label>
+                        <br>
+                        <input type="text" id="name" name="name" minlength="2" maxlength="100" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <br>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone:</label>
+                        <br>
+                        <input type="tel" id="phone" name="phone" minlength="7" maxlength="20" required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Message Information</legend>
+
+                    <p>
+                        <label for="subject">Subject:</label>
+                        <br>
+                        <input type="text" id="subject" name="subject" maxlength="100" required>
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                        <br>
+                        <textarea id="message" name="message" rows="6" cols="40" minlength="10" maxlength="1000"
+                            required></textarea>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit</button>
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Edozie Chidili.</p>
+
+        <p>Final HTML Practical Assessment.</p>
+
+        <p><a href="#home">Back to top</a></p>
+
+    </footer>
+
+</body>
+
+</html>
